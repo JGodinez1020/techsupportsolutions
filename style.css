@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+    background:
+    linear-gradient(
+        to right,
+        #e3f2fd,
+        #bbdefb,
+        #90caf9
+    );
+}
+
+header {
+    background: #0d47a1;
+    color: white;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+nav {
+    background: #1565c0;
+    padding: 15px;
+    text-align: center
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px
+}
+
+section {
+    padding: 30px
+}
+
+h2 {
+    color: #0d47a1
+}
+
+.card {
+    background: rgba(255,255,255,0.95);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+
+    transition: 0.3s;
+}
+``
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+footer {
+    background: #0d47a1;
+    color: #fff;
+    text-align: center;
+    padding: 15px
+}
+
+.logo {
+    width: 220px;
+    height: auto;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.boton-arriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #0d47a1;
+    color: white;
+    text-decoration: none;
+    padding: 15px 18px;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.boton-arriba:hover {
+    background: #1565c0;
+}
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.redes-sociales a {
+    background: white;
+    color: #0d47a1;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.redes-sociales a:hover {
+    background: #0d47a1;
+    color: white;
+}
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #0d47a1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1565c0;
+}
+h1 {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
