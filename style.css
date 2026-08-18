@@ -52,7 +52,6 @@ h2 {
 
     transition: 0.3s;
 }
-``
 
 .card:hover {
     transform: translateY(-5px);
@@ -135,4 +134,20 @@ button:hover {
 }
 h1 {
     text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+iframe {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+#inversion .card {
+    text-align: center;
+}
+
+#inversion ul {
+    text-align: left;
+    display: inline-block;
+    margin-bottom: 20px;
 }
